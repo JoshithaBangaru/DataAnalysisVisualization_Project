@@ -78,5 +78,3 @@ A ready-made `cleaned_data.csv` is included, so steps 2 and 3 work even without 
 ## Tech stack
 Python · pandas · NumPy · Matplotlib · Seaborn · Plotly · scikit-learn (K-Means, PCA) · regex · Jupyter
 
-## Data note
-The dataset contains names of survey respondents. If you publish this repository publicly, remove or anonymize the `Name` column first.
